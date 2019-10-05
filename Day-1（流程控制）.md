@@ -18,7 +18,7 @@
 <p>布尔表达式：必要参数，表示它最后返回的结果必须是一个布尔值。它可以是一个单纯的布尔变量或常量，也可以是使用关系或布尔运算符的表达式
 <p>语句序列：可选参数，可是一条或多条，当表达式的值为true时执行这些语句。若语句序列中仅有一条语句，则可省略条件语句中的{}；
 
-[简单的if语句](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/Getif.java)
+[Getif.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/Getif.java)
 
 ### if...else 条件语句
 > 条件语句中最常用的一种形式，它会针对某种条件有选择地作出处理。通常表现为“如果满足某种条件，就进行某种处理，否则就进行另一种处理”
@@ -28,7 +28,7 @@
 <p>表达式必须是boolean型，如表达式的值为true，则执行紧跟if语句的复合语句；如为false，则执行else后面的复合语句。
 <p>同简单的if条件语句一样，如果if..else语句的语句序列中只有一条语句，则可以省略该语句序列外面的{}。有时为了编程需要，else或if后面的{}中可以没有语句
 
-[Getifelse](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/Getifelse.java), 在主方法中定义变量，并通过使用if...else语句判断变量的值来决定输出结果.
+[Getifelse.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/Getifelse.java), 在主方法中定义变量，并通过使用if...else语句判断变量的值来决定输出结果.
 #### 三元运算符
 对于if..else语句可以使用三元运算符对语句进行简化，如：
 
@@ -39,3 +39,22 @@
 <p>上面的代码为求绝对值的语句，如a>0，就把a的值赋值给变量b，否则将-a赋值给变量b。也就是'?'前面的表达式为真，则将问好与冒号之间的表达式的计算结果赋值给变量b，否则将冒号后面的表达式的计算结果赋值给变量b。使用三元运算符的好处是可以使代码简洁，并且有一个返回值。
 
 ### if...else if多分支语句
+通常表现为，如果满足某种条件就进行某种处理，否则如果满足另一种条件则执行另一种处理
+
+`if(条件表达式1){语句序列1} else if(条件表达式2){语句序列2}....else if(表达式n){语句序列n}`
+<p>条件表达式1~n：必要参数，可以由多个表达式组成，但最后返回的结果一定要为boolean类型。
+<p>语句序列：可以是一条或多条语句，当条件表达式1的值为true时，执行语句序列1；当条件表达式2的值为true时，执行语句序列2，以此类推。当省略任意一组语句序列时，可保留其外面的{}，也可将其替代为；。
+
+[GetTerm.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/GetTerm.java)
+<p>在上面的例子中，x为20，所以条件1为假，程序向下执行判断下面的条件，条件2为真，所以执行条件x>10后面的程序块中的语句，输出"a的值大于10，但小于30"，然后退出if语句。
+
+### switch多分支语句
+`switch(表达式){ case 常量值1；语句块1  [break;]  ...  case 常量值n；  语句块n  [break;] default;  语句块n+1;[break;]}`
+<p>switch语句中表达式的值必须是整型、字符型或字符串类型，常量值1~n必须也是整型、字符型或字符串类型。switch语句首先计算表达式的值，如果表达式的值和某个case后面的变量值相同，则执行该case语句后的若干个语句直到遇见break语句。此时如若该case语句中没有break语句·将继续执行后面case中的若干个语句，直到遇见break。若没有一个常量的值与表达式的值相同，则执行default后面的语句。default语句为可选的，如若不存在，且switch语句中表达式的值不与任何case的常量值相同，switch不做任何处理。
+
+同一个switch语句，case的常量值必须互不相同
+
+[GetSwitch.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/GetSwitch.java)
+<p>在switch语句中，case语句后常量表达式的值可以为证书，但绝不可以是实数，例如：case 1.1;
+
+# 循环语句
