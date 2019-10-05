@@ -94,3 +94,5 @@ foreach语句中的元素变量x，不必对其进行初始化,例子如下：
 [Repetition.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/Repetition.java)
 
 # 实践与练习
+[Exe1.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/Exe1.java)
+[Exe101.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/Exe101.java)
