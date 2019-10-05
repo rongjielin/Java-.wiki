@@ -58,3 +58,39 @@
 <p>在switch语句中，case语句后常量表达式的值可以为证书，但绝不可以是实数，例如：case 1.1;
 
 # 循环语句
+> 循环语句就是在满足一定条件的情况下反复执行某一个操作。在java中提供了3中常用的循环语句，分别是while循环语句、do...while循环语句和for循环语句
+
+`while(条件表达式){执行语句}`
+<p>当条件表达式的返回值为真时，执行{}中的的语句，执行完其中的语句后，重新判断条件表达式的返回值，直到表达式返回的结果为假时，退出循环。while循环语句的执行过程如下：
+[GetSum.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/GetSum.java)
+
+### do...while循环语句
+> 与while循环语句类似，他们之间的区别是while语句为先判断条件是否成立在执行循环体，而do...while循环语句则限制性一次循环后，在判断条件是否成立。也就是说do...while循环语句中{}中的程序段至少要被执行一次
+
+`do{执行语句} while{条件表达式}`
+<p>do...while语句与while语句的一个明显区别是，do....while语句在结尾处多了个分号。根据do...while循环语句的语法特点总结出的do...while循环语句的执法过程
+
+[Cycle.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/Cycle.java)
+
+### for循环语句
+> for循环是java程序设计中最有用的循环语句之一。一个for循环可以用来重复执行某条语句，直到某个条件得到满足。在java5以后新增了foreach语法。
+#### for语句
+
+`for(表达式1；表达式2；表达式3){语句序列}`
+<p>表达式1：初始化表达式，负责完成变量的初始化
+<p>表达式2：循环条件表达式，值为boolean型的表达式，指定循环条件
+<p>表达式3：循环后操作表达式，负责修整变量，改变循环条件
+<p>在执行for循环时，首先执行表达式1，完成某一变量的初始化工作；下一步判断表达式2的值，若表达式2的值为true，则进入循环体；在执行完循环体后紧接着计算表达式3，这部分通常是增加或减少循环控制量的一个表达式。这样一轮循环就结束了。第二轮循环从计算表达式2开始，若表达式2返回true，则继续循环，否则跳出整个for语句。
+
+[Circulate.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/Circulate.java)
+
+#### foreach语句
+> 是for语句的特殊简化版，不能完全取代for语句，但任何foreach语句都可以改写为for语句版本。
+
+`for(元素变量x：遍历对象obj){ 引用了x的java语句}`
+
+foreach语句中的元素变量x，不必对其进行初始化,例子如下：
+
+[Repetition.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/Repetition.java)
+
+# 实践与练习
