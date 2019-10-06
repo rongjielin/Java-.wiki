@@ -94,8 +94,12 @@ foreach语句中的元素变量x，不必对其进行初始化,例子如下：
 [Repetition.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/Repetition.java)
 
 # 实践与练习
+判断偶或奇
+
 [Exe1.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/Exe1.java)
 
 [Exe101.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC4%E7%AB%A0/Exe101.java)
+
+while循环语句求:1 1/2! 1/3! ... 1/20!之和
 
 [Exe03.java](https://github.com/rongjielin/Java-/blob/master/第4章/Exe03.java)
