@@ -14,4 +14,4 @@
 
 * [获取字符串信息](https://github.com/rongjielin/Java-/wiki/Day-2~3%EF%BC%88%E5%AD%97%E7%AC%A6%E4%B8%B2%EF%BC%89#%E8%8E%B7%E5%8F%96%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%BF%A1%E6%81%AF)
 
-* [字符串操作](https://github.com/rongjielin/Java-/wiki/Day-2~3%EF%BC%88%E5%AD%97%E7%AC%A6%E4%B8%B2%EF%BC%89#%E5%AD%97%E7%AC%A6%E4%B8%B2%E6%93%8D%E4%BD%9C)
+* [字符串操作](https://github.com/rongjielin/Java-/wiki/Day-2~3%EF%BC%88%E5%AD%97%E7%AC%A6%E4%B8%B2%EF%BC%89#%E5%AD%97%E7%AC%A6%E4%B8%B2%E6%93%8D%E4%BD%9C-day3)
