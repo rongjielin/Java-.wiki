@@ -150,4 +150,38 @@ newChar：用于替换原来的字符串的内容
 例子：  [Opinion.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC5%E7%AB%A0/Opinion.java)
 
 ### 按字典顺序比较两个字符串
-`compareTO()`方法为按字典顺序比较两个字符串，该比较给予字符串中哥哥字符的Unicode值，按字典顺序将此String对象表示的字符序列与参数字符串所表示的字符序列进行比较
+`compareTO()`方法为按字典顺序比较两个字符串，该比较给予字符串中各个字符的Unicode值，按字典顺序将此String对象表示的字符序列与参数字符串所表示的字符序列进行比较。如果按紫点顺序此String对象位于参数字符串之前，则比较结果为一个负整数；如果按紫点顺序此String对象位于参数字符串之后，则比较结果为一个正整数；如果这两个字符串相等，则结果为0。
+
+语法： `str.compareTO(String otherstr)`        其中str、otherstr是参加比较的两个字符串对象
+
+`compareTO()`方法只有在equals(Object)方法返回true时才返回0.
+
+例子： [Wordbook.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC5%E7%AB%A0/Wordbook.java)
+
+### 字母大小写转换
+> 字符串的`toLowerCase()`方法可将字符串中的所有字符从大写字母改写为小写字母，而`toUpperCase()`方法可将字符串中的小写子母改写为大写字母。
+
+1. `toLowerCase()`方法   语法：str.toLowerCase()
+
+2.`toUpperCase()`方法    语法：str.toUpperCase()
+
+例子：[UpandLower.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC5%E7%AB%A0/UpandLower.java)
+
+### 字符串分割
+> 使用`split()`方法可以使字符串按指定的分割字符或字符串对内容进行分割，并将分割后的结果存放在字符串数组中。
+
+`split()`方法提供了一下两种重载形式
+
+1. `split(String sign)`    该方法可根据给定的分割符对字符串进行拆分。   
+
+语法： `str.split(String sign)`  其中sign为分割字符串的分割符，也可以使用正则表达式。
+
+2. `split(String sign,int limit)`  该方法可根据给定的分割符对字符串进行拆分，并限定拆分的次数。
+
+语法： `str.split(String sign,int limit)`  
+
+sign为分割字符串的分割符，也可以使用正则表达式。
+
+limit限制的分割次数
+
+例子：[Division.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC5%E7%AB%A0/Division.java)
