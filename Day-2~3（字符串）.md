@@ -80,3 +80,74 @@ substr：要搜索的字符串
 [Ref.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC5%E7%AB%A0/Ref.java)
 
 # 字符串操作 (Day3)
+> String类中包含了许多方法，允许程序员对字符串进行操作来满足实际编程中的需要。
+
+### 获取子字符串
+通过String类的`substring()`方法可对字符串进行截取。这些方法的共同点就是都利用字符串的下标进行截取，且应明确字符串下标是从0开始的。
+
+`substring()`方法被两种不同的方法重载，来满足不同的需要。
+
+1. `substring(int beginIndex)` --该方法返回的是从指定的索引位置开始截取直到该字符串结尾的子串
+
+语法： `substring(int beginindex)`
+
+beginindex指定从某一索引处开始截取字符串。
+实例：[Subsinb.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC5%E7%AB%A0/Subsinb.java)
+
+2. `substring(int beginIndex, int endIndex)` --该方法返回的是从字符串某一索引位置开始截取至某一索引位置结束的子串。
+
+语法：`substring(int beginindex, int endindex)`
+
+beginIndex:开始截取子字符串的索引位置。  endIndex:子字符串在整个字符串中的结束位置。  实例： [Subs.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC5%E7%AB%A0/Subs.java)
+
+### 去除空格
+`trim()`方法返回字符串的副本，忽略前导空格和尾部空格。
+
+语法：  `str.trim()` ,其中str为任意字符串对象
+
+例子： [blak.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC5%E7%AB%A0/Blak.java)
+
+### 字符串替换
+> `replace()`方法可实现将指定的字符或字符串替换成新的字符或字符串
+
+语法： `str.replace(char oldChar, char newChar)`
+
+oldChar: 要替换的字符或字符串
+
+newChar：用于替换原来的字符串的内容
+
+`replace()`方法返回的结果是一个新的字符串。如果字符串oldChar没有出现在该对象表达式中的字符串序列中，则将原字符串返回。
+
+例子： [NewStr.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC5%E7%AB%A0/NewStr.java)
+
+**！！！**  如果要替换的字符oldChar在字符串中重复出现多次，`replace()`方法会将所有oldChar全部替换成newChar。
+
+### 判断字符串的开始与结尾
+`startsWith()`方法与`endWith()`方法分别用于判断字符串是否以指定的内容开始或结束。这两个办法的返回值都为boolean类型。
+
+* `startsWith()`方法 --用于判断当前字符串对象的前缀是否是参数指定的字符串。
+
+语法：str.startsWith(String prefix)   其中prefix是指作为前缀的字符
+
+* `endWith()`方法 --用于判断当前字符串是否是以给定的子字符串结束
+
+语法：str.endsWith(String suffix)     其中suffix是指作为后缀的字符串
+
+例子： [StartOrEnd.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC5%E7%AB%A0/StartOrEnd.java)
+
+### 判断字符串是否相等
+对字符串对象进行比较不能简单地使用比较运算符==，因为比较运算符比较的是两个字符串的地址是否相同。即使两个字符串的内容相同，两个对象的内存地址也是不同的，使用比较运算符任然会返回false
+
+* `equals()`方法-- 如果两个字符串具有相同的字符和长度，则使用`equals()`方法进行比较时，返回true。
+
+语法： `str.equals(String otherstr)`    其中str、otherstr是参加比较的两个字符串对象。
+
+* `equalsIgnoreCase()`方法-- 使用`equals()`方法对字符串进行比较时是区分大小写的，而使用`equalsIgnoreCase()`方法是在忽略了大小写的情况下比较两个字符串是否相等，返回结果认为boolean类型
+
+语法： `str.equalsIgnoreCase(String otherstr)`   其中str、otherstr是参加比较的两个字符串对象
+
+
+例子：  [Opinion.java](https://github.com/rongjielin/Java-/blob/master/%E7%AC%AC5%E7%AB%A0/Opinion.java)
+
+### 按字典顺序比较两个字符串
+`compareTO()`方法为按字典顺序比较两个字符串，该比较给予字符串中哥哥字符的Unicode值，按字典顺序将此String对象表示的字符序列与参数字符串所表示的字符序列进行比较
